@@ -14,13 +14,13 @@
 
 
 
- **<h3 align="left">🚀 Passionate fullstack web developer, creating robust and scalable web applications. Skilled in both front-end and back-end technologies, with a keen eye for user experience and performance optimization.</h3>**
+ **<h3 align="left">Software engineer in Tanzania. I build web apps with TypeScript, React, Next.js and Angular, and the APIs behind them with Java and Node.js.</h3>**
 
 **<h3 align="left">Rapid Fire</h3>**
 
-- 💼 I'm currently Looking forward to: **Collaborate with developers in open source communities.**
-- 🌱 I'm currently learning: **📚 Exploring Spring boot**
-- 💬 Ask me about: **💡 JavaScript,Java,Typescript React,php,laravel,Angular,Symfony, Node.js, MongoDB, and RESTful APIs**
+<!-- - 💼 I'm currently Looking forward to: **Collaborate with developers in open source communities.** -->
+<!-- - 🌱 I'm currently learning: **📚 Exploring Spring boot** -->
+- 💬 Ask me about: **💡 JavaScript,Java,Typescript React,Next,php,laravel,Angular,Symfony, Node.js, Spring boot, and RESTful APIs**
 - ⚡ Fun fact: **🎢 Old CSS rules still work in modern browsers, meaning your 90s-styled website could still look the same today**
 
  **<h3 align="left">Skills</h3>**
@@ -30,6 +30,7 @@
  **<h3 align="left">GitHub Stats</h3>**
 
 <p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=andersonchale&theme=react&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=false&count_private=true&line_height=23" alt="GitHub stats Card" />
+<!-- 
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=andersonchale&theme=react&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=false&count_private=true&line_height=23" alt="GitHub stats Card" /> -->
   <img width="48%" src="https://streak-stats.demolab.com/?user=andersonchale&theme=react&hide_border=false&date_format=M+j%5B%2C+Y%5D&mode=daily&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&card_height=200" alt="GitHub streak Card" />
 </p>
