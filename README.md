@@ -1,8 +1,9 @@
-# Anderson Chale
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/phosphor-hero-dark.svg">
+  <img alt="Anderson Chale, software engineer in Tanzania, shown on a terminal screen" src="assets/phosphor-hero-light.svg" width="100%">
+</picture>
 
 Software engineer in Tanzania. I build web apps with TypeScript, React, Next.js and Angular, and the APIs behind them with Java and Node.js.
-
-<!-- Most of my code is in private repositories. I'm happy to talk through my work. -->
 
 [LinkedIn](https://www.linkedin.com/in/anderson-chale-23806139b/) · [Email](mailto:andersonchale400@gmail.com)
 
@@ -31,10 +32,15 @@ Software engineer in Tanzania. I build web apps with TypeScript, React, Next.js 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ### Activity
 
 ![GitHub contributions](https://streak-stats.demolab.com/?user=andersonchale&theme=react&hide_current_streak=true)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/phosphor-end-dark.svg">
+  <img alt="Session closed. Thanks for stopping by." src="assets/phosphor-end-light.svg" width="100%">
+</picture>
